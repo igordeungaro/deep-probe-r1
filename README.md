@@ -275,3 +275,12 @@ DeepSeek-R1 series support commercial use, allow for any modifications and deriv
 
 ## 9. Contact
 If you have any questions, please raise an issue or contact us at [service@deepseek.com](mailto:service@deepseek.com).
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [deepseek-ai/DeepSeek-R1](https://github.com/deepseek-ai/DeepSeek-R1), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: MIT License (mantida sem alterações).
+
+**Fonte original:** https://github.com/deepseek-ai/DeepSeek-R1
